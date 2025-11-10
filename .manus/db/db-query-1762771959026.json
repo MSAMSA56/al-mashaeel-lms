@@ -1,0 +1,9 @@
+{
+  "query": "CREATE TABLE IF NOT EXISTS users (\n  id INT AUTO_INCREMENT PRIMARY KEY,\n  openId VARCHAR(64) NOT NULL UNIQUE,\n  email VARCHAR(320),\n  password VARCHAR(255),\n  name TEXT,\n  phone VARCHAR(20),\n  profileImage TEXT,\n  role ENUM('student', 'teacher', 'admin', 'director') DEFAULT 'student' NOT NULL,\n  gradeId INT,\n  isActive BOOLEAN DEFAULT true NOT NULL,\n  createdAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP NOT NULL,\n  updatedAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP NOT NULL,\n  lastSignedIn TIMESTAMP DEFAULT CURRENT_TIMESTAMP NOT NULL\n);",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 34ZrpbvvocFb13p.eff402f2a339 --database 5yrDXeCmfZKeDikG9ehqrU --execute CREATE TABLE IF NOT EXISTS users (\n  id INT AUTO_INCREMENT PRIMARY KEY,\n  openId VARCHAR(64) NOT NULL UNIQUE,\n  email VARCHAR(320),\n  password VARCHAR(255),\n  name TEXT,\n  phone VARCHAR(20),\n  profileImage TEXT,\n  role ENUM('student', 'teacher', 'admin', 'director') DEFAULT 'student' NOT NULL,\n  gradeId INT,\n  isActive BOOLEAN DEFAULT true NOT NULL,\n  createdAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP NOT NULL,\n  updatedAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP NOT NULL,\n  lastSignedIn TIMESTAMP DEFAULT CURRENT_TIMESTAMP NOT NULL\n);",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 1688
+}

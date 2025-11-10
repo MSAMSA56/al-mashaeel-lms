@@ -1,0 +1,13 @@
+{
+  "query": "SELECT COLUMN_TYPE FROM INFORMATION_SCHEMA.COLUMNS WHERE TABLE_NAME='users' AND COLUMN_NAME='role';",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 34ZrpbvvocFb13p.eff402f2a339 --database 5yrDXeCmfZKeDikG9ehqrU --execute SELECT COLUMN_TYPE FROM INFORMATION_SCHEMA.COLUMNS WHERE TABLE_NAME='users' AND COLUMN_NAME='role';",
+  "rows": [
+    {
+      "COLUMN_TYPE": "enum('user','admin')"
+    }
+  ],
+  "messages": [],
+  "stdout": "COLUMN_TYPE\nenum('user','admin')\n",
+  "stderr": "",
+  "execution_time_ms": 1544
+}
