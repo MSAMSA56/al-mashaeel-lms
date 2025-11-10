@@ -1,0 +1,9 @@
+{
+  "query": "UPDATE users SET password = '$2b$10$Ht3unzQEV.OAGIKahTrYXeVIVmFinGUVKuix/YK7BNg6YjtoC1D/i' WHERE openId IN ('student-001', 'student-002', 'student-003', 'teacher-001', 'teacher-002', 'admin-001', 'director-001');",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 34ZrpbvvocFb13p.eff402f2a339 --database 5yrDXeCmfZKeDikG9ehqrU --execute UPDATE users SET password = '$2b$10$Ht3unzQEV.OAGIKahTrYXeVIVmFinGUVKuix/YK7BNg6YjtoC1D/i' WHERE openId IN ('student-001', 'student-002', 'student-003', 'teacher-001', 'teacher-002', 'admin-001', 'director-001');",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 1530
+}

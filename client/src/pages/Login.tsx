@@ -254,12 +254,7 @@ export default function Login() {
           </Card>
         )}
 
-        {/* Demo Info */}
-        <div className="mt-6 p-4 bg-slate-700/50 rounded-lg border border-slate-600">
-          <p className="text-xs text-slate-400">
-            <span className="font-semibold text-slate-300">ملاحظة:</span> هذا نظام حقيقي. استخدم بيانات الدخول الخاصة بك.
-          </p>
-        </div>
+
       </div>
     </div>
   );
